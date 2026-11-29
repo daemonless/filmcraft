@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-29T08:36:36Z",
+  "generated": "2026-11-29T09:33:38Z",
   "image": "filmcraft",
   "tags": {
     "latest-aarch64": {
       "app_version": "0.21.0",
       "arch": "aarch64",
-      "generated": "2026-11-29T08:35:48Z",
+      "generated": "2026-11-29T09:32:49Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
