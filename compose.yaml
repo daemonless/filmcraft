@@ -3,7 +3,7 @@ name: filmcraft
 x-daemonless:
   title: "FilmCraft"
   icon: ":material-filmstrip:"
-  category: "Photos & Media"
+  category: "Media & Photos"
   description: "Open-source, clean-room reimplementation of Adobe Premiere Pro in Rust, served as a WebAssembly web app on FreeBSD."
   upstream_url: "https://github.com/storytold/filmcraft"
   web_url: "https://getartcraft.com/apps/filmcraft"
